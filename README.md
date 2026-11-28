@@ -75,6 +75,19 @@ config.template.json
 
 本项目仅供个人学习研究，内容版权归原平台及作者所有，请遵守相关平台的用户协议。
 
+## 独立 App「小红书TV」（tv-app/）
+
+不依赖 FongMi 的原生电视 App（包名 `io.github.lofxf.xhstv`）：
+
+- 界面：频道栏（推荐/影视/美食…）+ 视频网格（遥控器焦点放大、滚动自动加载）、搜索、账号；
+- 登录：打开即提示扫码，小红书 App 扫一扫确认，二维码过期自动刷新；
+- 播放：Media3 全屏播放，↑↓ 上一个/下一个视频，←→ 快退/快进 10 秒，OK 暂停；
+- 数据：后台隐藏 WebView 运行小红书网页，接口在网页内由网站自己的代码签名执行；笔记详情读取页面内的 `__INITIAL_STATE__`。
+  这部分代码在 `core/`，与 FongMi 爬虫共用。
+- 下载：[Releases → xhs-tv-app](https://github.com/lofxf/xhs-android-tv/releases/tag/xhs-tv-app)，Downloader 输入
+  `https://github.com/lofxf/xhs-android-tv/releases/download/xhs-tv-app/XhsTV-app.apk`
+- 构建：`./gradlew -p tv-app :app:assembleRelease`（需要 Android SDK），CI 见 `.github/workflows/tv-app.yml`。
+
 ## 独立安装版「小红书TV」（FongMi 改版）
 
 想和原来的 FongMi 分开用（原版继续用饭太硬等配置），可以装这个改版：

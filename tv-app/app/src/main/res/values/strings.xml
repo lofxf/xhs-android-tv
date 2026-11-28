@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">小红书TV</string>
+    <string name="search">搜索</string>
+    <string name="login">扫码登录</string>
+    <string name="loading">加载中…</string>
+    <string name="search_hint">输入关键词，搜索视频</string>
+    <string name="login_title">打开小红书 App，扫一扫登录</string>
+    <string name="login_tip">首页左上角 ≡ 或「我」页面右上角的扫一扫</string>
+    <string name="refresh_qr">刷新二维码</string>
+</resources>

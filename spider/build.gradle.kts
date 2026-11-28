@@ -5,6 +5,9 @@ val d8Path: String by rootProject.extra
 
 val bundled by configurations.creating
 
+// Shared 小红书 / 哔哩哔哩 core (also compiled into the standalone tv-app).
+the<SourceSetContainer>()["main"].java.srcDir(rootProject.file("core/src/main/java"))
+
 dependencies {
     "compileOnly"(project(":catvod-stub"))
     "compileOnly"(files(androidJarPath))
